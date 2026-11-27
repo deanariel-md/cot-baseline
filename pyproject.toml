@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cot-baseline"
+version = "1.0.0"
+description = "Check the direct-answer baseline behind a chain-of-thought gain: the share of long direct answers (w) and the corrected gain."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [
+  {name = "Dean Ariel"}, {name = "Eyal Hadad"}, {name = "Harel Navon"},
+  {name = "Tomer Hamuel"}, {name = "Ran Balicer"}, {name = "Seffi Cohen"},
+]
+keywords = ["chain-of-thought", "language models", "evaluation"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+hf = ["transformers>=4.40"]
+test = ["pytest>=7"]
+
+[project.scripts]
+cot-baseline = "cot_baseline.cli:main"
+
+[project.urls]
+Repository = "https://github.com/deanariel-md/cot-baseline"
+
+[tool.setuptools.packages.find]
+where = ["src"]

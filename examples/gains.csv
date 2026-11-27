@@ -1,0 +1,4 @@
+model,forced_gain,w
+model-a,30.0,0.50
+model-b,24.0,0.25
+model-c,18.0,0.00

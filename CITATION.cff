@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and this software."
+type: software
+title: "cot-baseline: share of long direct answers and the corrected chain-of-thought gain"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/deanariel-md/cot-baseline"
+authors:
+  - family-names: Ariel
+    given-names: Dean
+    orcid: "https://orcid.org/0009-0003-8552-104X"
+  - family-names: Hadad
+    given-names: Eyal
+  - family-names: Navon
+    given-names: Harel
+  - family-names: Hamuel
+    given-names: Tomer
+  - family-names: Balicer
+    given-names: Ran
+  - family-names: Cohen
+    given-names: Seffi
+preferred-citation:
+  type: article
+  title: "Spontaneous reasoning reorders language models’ gains from chain-of-thought"
+  authors:
+    - family-names: Ariel
+      given-names: Dean
+    - family-names: Hadad
+      given-names: Eyal
+    - family-names: Navon
+      given-names: Harel
+    - family-names: Hamuel
+      given-names: Tomer
+    - family-names: Balicer
+      given-names: Ran
+    - family-names: Cohen
+      given-names: Seffi
+  year: 2026
